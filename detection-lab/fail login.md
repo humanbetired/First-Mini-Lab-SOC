@@ -16,6 +16,6 @@ Enter wrong password multiple times.
 Wazuh detected failed login attempts.
 
 Rule triggered:
-Rule ID: 6106
+Rule ID: 60122
 
 Severity: Level 3
